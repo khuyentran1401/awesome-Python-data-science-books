@@ -13,6 +13,8 @@ Probably the best curated list of data science books in Python.
 * [Time Series](#time-series)
 * [Natural Language Processing](#natural-language-processing)
 * [Deep Learning](#deep-learning)
+* [Generative AI & LLMs](#generative-ai--llms)
+* [Agentic AI](#agentic-ai)
 * [Scraping](#scraping)
 * [Career in Data Science](#career-in-data-science)
 <h2 id='statistics'> Statistics <img src="images/calculating.png"></h2>
@@ -171,6 +173,21 @@ Probably the best curated list of data science books in Python.
 <br>Learn essential concepts in deep learning through visualization with little math. 
 </details>
 
+<h2 id='generative-ai--llms'> Generative AI & LLMs </h2>
+<details><summary><a href="https://www.oreilly.com/library/view/hands-on-large-language/9781098150952/">Hands-On Large Language Models: Language Understanding and Generation</a> - Jay Alammar & Maarten Grootendorst </summary>
+<br>Learn how to build, fine-tune, and deploy large language models using visual explanations, Transformers, embeddings, semantic search, and retrieval-augmented generation (RAG) in Python.
+</details>
+<details><summary><a href="https://www.oreilly.com/library/view/ai-engineering/9781098166298/">AI Engineering: Building Applications with Foundation Models</a> - Chip Huyen </summary>
+<br>Learn how to design, evaluate, and optimize production applications built on top of foundation models, covering prompt engineering, RAG, fine-tuning, dataset engineering, and inference optimization.
+</details>
+<details><summary><a href="https://www.oreilly.com/library/view/building-llms-for/9798324731472/">Building LLMs for Production: Enhancing LLM Abilities and Reliability with Prompting, Fine-Tuning, and RAG</a> - Louis-François Bouchard & Louie Peters </summary>
+<br>Learn how to build reliable and scalable LLM applications in Python using prompting techniques, LangChain, LlamaIndex, vector indexes, and fine-tuning workflows.
+</details>
+
+<h2 id='agentic-ai'> Agentic AI </h2>
+<details><summary><a href="https://www.oreilly.com/library/view/building-ai-agents/9781835087060/">Building AI Agents with LLMs, RAG, and Knowledge Graphs</a> - Salvatore Raieli & Gabriele Iuculano </summary>
+<br>Learn how to architect autonomous single and multi-agent systems in Python that reason, plan, use external tools, and ground their decisions in RAG pipelines and knowledge graphs.
+</details>
 
 <h2 id='scraping'> Scraping <img src="images/scraping.png"></h2>
 <details><summary><a href="https://www.amazon.com/Web-Scraping-Python-Collecting-Modern/dp/1491910291">Web Scraping with Python: Collecting Data from the Modern Web</a> - Ryan Mitchell </summary>
